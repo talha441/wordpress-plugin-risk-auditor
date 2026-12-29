@@ -53,3 +53,39 @@ All tests should show **OK**.
 
 ## © Copyright
 Copyright © 2026 Abu Talha — Cyber Solution BD. **All Rights Reserved.** Copying, reusing, modifying, distributing or selling this code without written permission is prohibited.
+
+## 📖 বিস্তারিত গাইডলাইন / Detailed Guideline
+
+### আগে যা install লাগবে / Prerequisites
+- **Python 3.10+** — computer: https://www.python.org/downloads/ ; মোবাইলে Termux (F-Droid থেকে), তারপর:
+```bash
+pkg install python git -y
+```
+- আর কোনো package লাগবে না (standard library only), যদি উপরে অন্য কিছু না বলা থাকে।
+
+### Step 1 — Download
+```bash
+git clone https://github.com/talha441/wordpress-plugin-risk-auditor.git
+```
+
+### Step 2 — Folder-এ ঢোকো
+```bash
+cd wordpress-plugin-risk-auditor
+```
+
+### Step 3 — Run করো
+```bash
+python wpaudit.py --help
+```
+Help দেখে নিজের দরকারমতো command দাও। উপরের Usage-এ ready example দেওয়া আছে। Windows-এ `python`, Mac/Linux/Termux-এ কাজ না করলে `python3`।
+
+### Step 4 — Test
+```bash
+python -m unittest discover -s tests -v
+```
+`OK` আসলে সব ঠিক।
+
+### সমস্যা হলে / Troubleshooting
+- `python not found` → Python install করো; Termux-এ `pkg install python -y`
+- `git not found` → Termux-এ `pkg install git -y`; computer-এ https://git-scm.com
+- তবু সমস্যা হলে এই repo-র **Issues**-এ screenshot দিয়ে লেখো।
